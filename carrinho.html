@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="css/carousel.css" rel="stylesheet">
+    <link href="css/headers.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/carrinho.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom"> <a href="/"
+                class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                <!-- <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                    <use xlink:href="#bootstrap"></use>
+                </svg>
+                ! espaço para o logotipo
+                --> <span class=" nomedalanchonete">Vilmar Lanches</span> </a>
+            <ul class="nav nav-pills">
+                <li class="nav-item"><a href="index.html" class="nav-link active" aria-current="page">Início</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link" data-bs-toggle="dropdown" aria-expanded="false">Cardápio</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="cardapiohamb.html">Hambúrgueres</a></li>
+                        <li><a class="dropdown-item" href="cardapiohotdog.html">Hot Dogs</a></li>
+                        <li><a class="dropdown-item" href="cardapiorefri.html">Refrigerantes</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Sobre</a></li>
+            </ul>
+            <div class="carrinho-container">
+                <a href="carrinho.html">
+                    <button class="btn-carrinho" onclick="abrirCarrinho()">
+                        🛒 <span id="contador-carrinho">0</span>
+                    </button>    
+                </a>
+            </div>
+        </header>
+    </div>
+    <main>
+        <div class="album py-5">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-1 row-cols-md-2 row-cols-lg-2 g-3">
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img card-img-top"
+                                height="225" preserveAspectRatio="xMidYMid slice" role="img" width="100%"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <title>Título da oferta do dia</title>
+                                <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%"
+                                    fill="#eceeef" dy=".3em">Thumbnail</text>
+                            </svg>
+                            <!-- ! espaço reservado para a imagem do lanche do dia -->
+                            <div class="card-body">
+                                <h3>Nome do lanche</h3>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="ingredient-options">
+                                        <h6>Personalizar:</h6>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="hamburguer1">
+                                            <label class="form-check-label" for="hamburguer1">Hambúrguer</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="artesanal1">
+                                            <label class="form-check-label" for="artesanal1">Hambúrguer
+                                                Artesanal</label>
+                                        </div>
+                                        <br>
+                                        <div class="ingredient-item d-flex justify-content-between align-items-center mb-1">
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" data-ingredient="salsicha" checked>
+                                                <label class="form-check-label">Salsicha</label>
+                                            </div>
+                                            <div class="counter-controls">
+                                                <button type="button" class="btn btn-sm btn-outline-secondary decrease-btn">-</button>
+                                                <span class="counter-value mx-1" data-min="0" data-max="4">2</span>
+                                                <button type="button" class="btn btn-sm btn-outline-secondary increase-btn">+</button>
+                                            </div>
+                                        </div>
+                                        <div class="form-check form-check-inline me-3">
+                                            <input class="form-check-input" type="checkbox" id="alface1" checked>
+                                            <label class="form-check-label" for="alface1">Alface</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline me-3">
+                                            <input class="form-check-input" type="checkbox" id="tomate1">
+                                            <label class="form-check-label" for="tomate1">Tomate</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="milho1">
+                                            <label class="form-check-label" for="milho1">Milho</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="batata1">
+                                            <label class="form-check-label" for="batata1">Batata Palha</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="ketchup1">
+                                            <label class="form-check-label" for="ketchup1">Ketchup</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="maionese1">
+                                            <label class="form-check-label" for="maionese1">Maionese</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="bacon1">
+                                            <label class="form-check-label" for="bacon1">Bacon</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="calabresa1">
+                                            <label class="form-check-label" for="calabresa1">Calabresa</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="frango1">
+                                            <label class="form-check-label" for="frango1">Frango</label>
+                                        </div>
+                                        <br>
+                                        <div class="ingredient-item d-flex justify-content-between align-items-center mb-1">
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" data-ingredient="ovo" checked>
+                                                <label class="form-check-label">Ovo</label>
+                                            </div>
+                                            <div class="counter-controls">
+                                                <button type="button" class="btn btn-sm btn-outline-secondary decrease-btn">-</button>
+                                                <span class="counter-value mx-1" data-min="0" data-max="4">2</span>
+                                                <button type="button" class="btn btn-sm btn-outline-secondary increase-btn">+</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img card-img-top"
+                                height="225" preserveAspectRatio="xMidYMid slice" role="img" width="100%"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <title>Título da oferta do dia</title>
+                                <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%"
+                                    fill="#eceeef" dy=".3em">Thumbnail</text>
+                            </svg>
+                            <!-- ! espaço reservado para a imagem do lanche do dia -->
+                            <div class="card-body">
+                                <h3>Nome do lanche</h3>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="ingredient-options">
+                                        <h6>Personalizar:</h6>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="hamburguer1">
+                                            <label class="form-check-label" for="hamburguer1">Hambúrguer</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="artesanal1">
+                                            <label class="form-check-label" for="artesanal1">Hambúrguer
+                                                Artesanal</label>
+                                        </div>
+                                        <br>
+                                        <div class="ingredient-item d-flex justify-content-between align-items-center mb-1">
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" data-ingredient="salsicha" checked>
+                                                <label class="form-check-label">Salsicha</label>
+                                            </div>
+                                            <div class="counter-controls">
+                                                <button type="button" class="btn btn-sm btn-outline-secondary decrease-btn">-</button>
+                                                <span class="counter-value mx-1" data-min="0" data-max="4">2</span>
+                                                <button type="button" class="btn btn-sm btn-outline-secondary increase-btn">+</button>
+                                            </div>
+                                        </div>
+                                        <div class="form-check form-check-inline me-3">
+                                            <input class="form-check-input" type="checkbox" id="alface1" checked>
+                                            <label class="form-check-label" for="alface1">Alface</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline me-3">
+                                            <input class="form-check-input" type="checkbox" id="tomate1">
+                                            <label class="form-check-label" for="tomate1">Tomate</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="milho1">
+                                            <label class="form-check-label" for="milho1">Milho</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="batata1">
+                                            <label class="form-check-label" for="batata1">Batata Palha</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="ketchup1">
+                                            <label class="form-check-label" for="ketchup1">Ketchup</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="maionese1">
+                                            <label class="form-check-label" for="maionese1">Maionese</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="bacon1">
+                                            <label class="form-check-label" for="bacon1">Bacon</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="calabresa1">
+                                            <label class="form-check-label" for="calabresa1">Calabresa</label>
+                                        </div>
+                                        <br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="frango1">
+                                            <label class="form-check-label" for="frango1">Frango</label>
+                                        </div>
+                                        <br>
+                                        <div class="ingredient-item d-flex justify-content-between align-items-center mb-1">
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" data-ingredient="ovo" checked>
+                                                <label class="form-check-label">Ovo</label>
+                                            </div>
+                                            <div class="counter-controls">
+                                                <button type="button" class="btn btn-sm btn-outline-secondary decrease-btn">-</button>
+                                                <span class="counter-value mx-1" data-min="0" data-max="4">2</span>
+                                                <button type="button" class="btn btn-sm btn-outline-secondary increase-btn">+</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="js/carrinho.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
