@@ -190,3 +190,106 @@ header .nav {
 .textobranco{
     color: #fff !important;
 }
+
+/* parte evitando bootstrap para posterior anuncios */
+.containerbase {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.direita {
+    width: 10%;
+}
+
+.esquerda {
+    width: 10%;
+}
+
+.conteudo {
+    width: 80%;
+    padding: 40px;
+    padding-top: 60px;
+
+}
+.separado {
+    padding-top: 30px;
+    width: 40%;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    margin-bottom: 25px;
+
+}
+.separado >a{
+    width: 100%;
+}
+
+
+.separador {
+    padding-top: 30px;
+    width: 100%;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+/* Barra de rolagem */
+::-webkit-scrollbar {
+    width: 12px;
+    background: #fcae03;
+}
+
+/* Parte móvel da barra */
+::-webkit-scrollbar-thumb {
+    background: #a51211;
+    border-radius: 6px;
+}
+
+/* Fundo da barra */
+::-webkit-scrollbar-track {
+    background: #fcae03;
+}
+.card {
+    width: 100%;
+    height: 450px;
+    border-radius: 8px;
+    border: 1px solid #000;
+    background-color: #ffff;
+    box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    /* font-family: 'Comic'; */
+    font-size: 25px;
+    font-weight: bold;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+}
+@media (max-width: 1070px) {
+    .separador{
+        flex-direction: column;
+    }
+    .separado{
+        width:90%;
+    }
+    .containerbase{
+        flex-direction: column;
+    }
+    .conteudo{
+        width:100%;
+    }
+    .direita, .esquerda{
+        display:none;
+    }
+    .titulodepagina {
+    font-size: 4.5rem;
+    font-weight: bold;
+    color: #fcae03;
+}
+}
